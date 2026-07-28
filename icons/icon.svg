@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">JOLT</title>
+  <rect width="512" height="512" fill="#f2ede6"/>
+  <rect y="0" width="512" height="22" fill="#0d0d0d"/>
+  <rect y="496" width="512" height="16" fill="#0d0d0d"/>
+  <path d="M297 70 150 289h98l-32 153 148-225h-99z" fill="#0d5eff"/>
+  <circle cx="127" cy="155" r="31" fill="#e8280b"/>
+  <rect x="343" y="332" width="62" height="62" fill="#1a8c3a"/>
+</svg>
